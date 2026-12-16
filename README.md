@@ -101,3 +101,9 @@ C# 引擎源码包在 outputs/nba-cv-engine，它启动 Python worker，不重�
 根 README 是唯一功能说明入口。详细文档包括 cv_tools/README.md、cv_tools/AI_SPOT_CHECK.md、cv_tools/skills/nba-player-evidence/SKILL.md、outputs/nba-cv-engine/SCENE_GATE_CONTRACT.md、docs/agent_runbook.md、prompts/ 和 docs/implementation_status.md。
 
 不要将 .pem、API key、token、模型权重、视频、__pycache__、bin、obj 或运行产物提交到 GitHub。
+
+## 许可
+
+本仓库新写的工具代码采用 [MIT License](LICENSE)。
+
+许可范围只覆盖工具代码本身，不包括视频、模型权重、第三方依赖、源对话记录与标注数据；这些资产按各自来源与约定单独处理。
